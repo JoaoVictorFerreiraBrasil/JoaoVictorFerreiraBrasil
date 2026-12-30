@@ -51,16 +51,6 @@ const joaoVictor = {
 
 ---
 
-## 💼 Contribuições no trabalho
-
-<div align="center">
-
-[![Contribuições na conta do trabalho](https://ghchart.rshah.org/joaovictordafel)](https://github.com/joaovictordafel)
-
-</div>
-
----
-
 ## 📬 Contato
 
 <div align="center">
